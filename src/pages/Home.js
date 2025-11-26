@@ -13,7 +13,7 @@ export default function Home() {
   digital solutions.
 </p>
 
-      <a href="Sachin_Prabhakar_Ghadashi_DataAnalyst.pdf" className="btn">Download Resume</a>
+      <a href="Sachin_Prabhakar_GhadashiDataAnalyst.pdf" className="btn">Download Resume</a>
     </div>
   );
 }
