@@ -1,0 +1,28 @@
+.contact {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact h1 {
+  font-size: 38px;
+  margin-bottom: 30px;
+}
+
+.contact p {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #c7c7c7;
+}
+
+.contact p:hover {
+  color: #00eaff;
+  transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+  .home h1 { font-size: 30px; }
+  .home h2 { font-size: 18px; }
+  .project-card { width: 95%; }
+  .nav { padding: 0 20px; }
+  .nav ul { gap: 15px; }
+}

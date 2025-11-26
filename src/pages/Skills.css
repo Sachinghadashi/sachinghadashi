@@ -1,0 +1,42 @@
+.skills {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.skills h1 {
+  font-size: 38px;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  width: 90%;
+  margin: auto;
+}
+
+.card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #00eaff;
+  transform: scale(1.05);
+}
+
+.card h3 {
+  margin-top: 15px;
+  font-size: 22px;
+}
+@media (max-width: 600px) {
+  .home h1 { font-size: 30px; }
+  .home h2 { font-size: 18px; }
+  .project-card { width: 95%; }
+  .nav { padding: 0 20px; }
+  .nav ul { gap: 15px; }
+}

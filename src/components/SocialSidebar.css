@@ -1,0 +1,33 @@
+.social-sidebar {
+  position: fixed;
+  top: 35%;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 99;
+}
+
+.social-sidebar a {
+  font-size: 28px;
+  color: #00eaff;
+  transition: 0.3s;
+  background: #111;
+  border: 1px solid #00eaff;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.social-sidebar a:hover {
+  background: #00eaff;
+  color: #000;
+  transform: translateX(6px) scale(1.1);
+}
+
+/* For mobile screens remove sidebar left space */
+@media (max-width: 700px) {
+  .social-sidebar {
+    left: 8px;
+    gap: 14px;
+  }
+}
